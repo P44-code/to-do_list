@@ -1,0 +1,49 @@
+body{
+    background-color: black;
+    height: 100vh;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    width: 90%;
+    max-width: 450px; /* Limits how wide the list can get */
+    margin: 0 auto;   /* Centers it on the screen */
+}
+#alltask{
+    list-style: none;
+    padding: 0;
+}
+.li-text{
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 10px;
+    
+}
+.span-text{
+    overflow-wrap: break-word;
+    word-break: break-word;
+    flex-grow: 1;
+    min-width: 0;
+}
+.dn ,.dl{
+    min-width: 5px;
+    flex-shrink: 0;
+}
+form {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex-grow: 1;       /* The input takes all available space */
+    padding: 12px;      /* Bigger tap target for mobile */
+}
+@media (max-width: 400px) {
+    .li-text {
+        padding: 10px 5px; /* Less padding on tiny screens */
+        font-size: 14px;   /* Slightly smaller text */
+    }
+}
